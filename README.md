@@ -23,7 +23,6 @@ For a production-style local build:
 
 ```bash
 npm run build
-npx wrangler pages deploy dist-client
 ```
 
 The build produces a self-contained static site in `dist-client/`.
@@ -37,6 +36,14 @@ This branch is ready for Cloudflare Pages. Import the repository in the Cloudfla
 - Node.js: 20+
 
 The included `wrangler.jsonc` exposes the same output directory for direct Wrangler deployment. No bindings, secrets, databases, Workers API, or Browser Rendering entitlement are required.
+
+For a direct CLI deployment, run:
+
+```bash
+npm run deploy:cloudflare
+```
+
+This command deploys `dist-client` to **Cloudflare Pages**. Do not use `wrangler deploy`, which is the separate command for deploying a Worker script.
 
 ## Useful commands
 

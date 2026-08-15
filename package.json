@@ -11,6 +11,7 @@
     "dev:client": "vite --host 127.0.0.1",
     "build": "npm run build:static",
     "build:static": "npm run content:static && vite build",
+    "deploy:cloudflare": "npm run build && npx wrangler pages deploy dist-client --project-name salesforce-studybook",
     "test": "npm run test:client",
     "test:client": "vitest run tests/client",
     "test:e2e": "playwright test",
